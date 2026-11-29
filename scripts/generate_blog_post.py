@@ -329,33 +329,107 @@ def build_length_adjustment_prompt(article: dict[str, Any], current_words: int) 
 {json.dumps(article, ensure_ascii=False)}"""
 
 
+def discover_image_models(api_key: str) -> tuple[list[str], list[str]]:
+    imagen_models: list[str] = []
+    gemini_img_models: list[str] = []
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+        resp = requests.get(url, timeout=30)
+        if resp.ok:
+            for item in resp.json().get("models", []):
+                name = (item.get("name") or "").replace("models/", "")
+                methods = item.get("supportedGenerationMethods") or []
+                if "imagen" in name and "predict" in methods:
+                    imagen_models.append(name)
+                elif "image" in name and "generateContent" in methods:
+                    gemini_img_models.append(name)
+    except Exception as exc:
+        print(f"[warn] Erro ao listar modelos de imagem Gemini: {exc}")
+
+    for default_im in ("imagen-4.0-generate-001", "imagen-3.0-generate-002"):
+        if default_im not in imagen_models:
+            imagen_models.append(default_im)
+    for default_gm in ("gemini-2.5-flash-image", "gemini-3-pro-image-preview", "gemini-2.0-flash-exp-image-generation"):
+        if default_gm not in gemini_img_models:
+            gemini_img_models.append(default_gm)
+    return imagen_models, gemini_img_models
+
+
+def fetch_openverse_photo(out_path: Path, slug: str) -> bool:
+    queries = [
+        "business office laptop",
+        "legal contract signing",
+        "corporate meeting desk",
+        "financial spreadsheet laptop",
+        "government building architecture",
+        "lawyer office documents",
+    ]
+    # Escolhe uma query deterministica baseada no slug para variar as fotos entre artigos
+    idx = sum(ord(c) for c in slug) % len(queries)
+    ordered_queries = queries[idx:] + queries[:idx]
+
+    for q in ordered_queries[:3]:
+        try:
+            resp = requests.get(
+                "https://api.openverse.org/v1/images/",
+                params={
+                    "q": q,
+                    "aspect_ratio": "wide",
+                    "license_type": "commercial",
+                    "page_size": 10,
+                },
+                headers={"User-Agent": "SentinelaDiarioBlogBot/1.0"},
+                timeout=25,
+            )
+            if not resp.ok:
+                continue
+            results = resp.json().get("results") or []
+            for item in results:
+                img_url = item.get("url")
+                if not img_url:
+                    continue
+                try:
+                    img_resp = requests.get(img_url, headers={"User-Agent": "SentinelaDiarioBlogBot/1.0"}, timeout=25)
+                    if img_resp.ok and len(img_resp.content) > 15_000:
+                        save_resized_jpg(img_resp.content, out_path)
+                        print(f"[ok] Foto editorial obtida via Openverse (query='{q}').")
+                        return True
+                except Exception:
+                    continue
+        except Exception as exc:
+            print(f"[warn] Openverse query '{q}' falhou: {exc}")
+    return False
+
+
 def generate_cover_image(api_key: str, image_prompt: str, out_path: Path, title_fallback: str, category_fallback: str) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    imagen_model = os.getenv("GEMINI_IMAGE_MODEL", "imagen-3.0-generate-002")
+    imagen_models, gemini_img_models = discover_image_models(api_key)
 
-    # 1) Tenta Imagen 3/4 via :predict
-    try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{imagen_model}:predict?key={api_key}"
-        payload = {
-            "instances": [{"prompt": image_prompt}],
-            "parameters": {"sampleCount": 1, "aspectRatio": "16:9"},
-        }
-        resp = requests.post(url, json=payload, timeout=90)
-        if resp.ok:
-            preds = resp.json().get("predictions") or []
-            if preds and preds[0].get("bytesBase64Encoded"):
-                img_bytes = base64.b64decode(preds[0]["bytesBase64Encoded"])
-                save_resized_jpg(img_bytes, out_path)
-                return
-    except Exception as exc:
-        print(f"[warn] Imagen fallback check: {exc}")
-
-    # 2) Tenta Gemini image generation via :generateContent
-    for fallback_model in ("gemini-2.5-flash-image", "gemini-2.0-flash-exp-image-generation"):
+    # 1) Tenta modelos Imagen via :predict
+    for imagen_model in imagen_models:
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{fallback_model}:generateContent?key={api_key}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{imagen_model}:predict?key={api_key}"
             payload = {
-                "contents": [{"parts": [{"text": f"Create a 16:9 photorealistic editorial image: {image_prompt}"}]}],
+                "instances": [{"prompt": image_prompt}],
+                "parameters": {"sampleCount": 1, "aspectRatio": "16:9"},
+            }
+            resp = requests.post(url, json=payload, timeout=90)
+            if resp.ok:
+                preds = resp.json().get("predictions") or []
+                if preds and preds[0].get("bytesBase64Encoded"):
+                    img_bytes = base64.b64decode(preds[0]["bytesBase64Encoded"])
+                    save_resized_jpg(img_bytes, out_path)
+                    print(f"[ok] Imagem gerada via {imagen_model}.")
+                    return
+        except Exception as exc:
+            print(f"[warn] {imagen_model} falhou: {exc}")
+
+    # 2) Tenta modelos Gemini Image via :generateContent
+    for gm_model in gemini_img_models:
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{gm_model}:generateContent?key={api_key}"
+            payload = {
+                "contents": [{"parts": [{"text": f"Create a 16:9 photorealistic editorial corporate photograph: {image_prompt}"}]}],
                 "generationConfig": {"responseModalities": ["IMAGE"]},
             }
             resp = requests.post(url, json=payload, timeout=90)
@@ -366,11 +440,16 @@ def generate_cover_image(api_key: str, image_prompt: str, out_path: Path, title_
                         if inline and inline.get("data"):
                             img_bytes = base64.b64decode(inline["data"])
                             save_resized_jpg(img_bytes, out_path)
+                            print(f"[ok] Imagem gerada via {gm_model}.")
                             return
         except Exception as exc:
-            print(f"[warn] {fallback_model} failed: {exc}")
+            print(f"[warn] {gm_model} falhou: {exc}")
 
-    # 3) Fallback local com Pillow (identidade visual Sentinela Diario 1280x720)
+    # 3) Fallback para fotografia real gratuita via Openverse (CC comercial)
+    if fetch_openverse_photo(out_path, out_path.stem):
+        return
+
+    # 4) Último recurso: fallback local com Pillow
     print("[warn] Usando fallback local Pillow para gerar imagem de capa 1280x720.")
     create_fallback_cover(out_path, title_fallback, category_fallback)
 
