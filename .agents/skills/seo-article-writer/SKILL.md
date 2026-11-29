@@ -36,8 +36,8 @@ Google's ranking systems reward **people-first content** with strong **E-E-A-T**
 - **Strict Heading Hierarchy:**
   - Exactly **one `<h1>`** per page, matching the search intent and aligned with `<title>`.
   - Use `<h2>` for major sections (often phrased as clear questions or action topics) and `<h3>` for subpoints. Never skip heading levels (`h1` -> `h3`).
-- **Scannability:**
-  - Keep paragraphs short (2–4 lines, ~40–70 words).
+- **Scannability & Typography:**
+  - Keep paragraphs short (2–4 lines, ~40–70 words) and justified (`text-align: justify;` on `article p` and `article li`).
   - Use `<ul>` / `<ol>` lists, comparison `<table>`s, and `<strong>` highlights for key takeaways—never walls of text.
 - **Depth & Original Value (No Fluff / No Thin Content):**
   - Include concrete examples, legal/operational context (e.g., deadlines, real scenarios, official sources), and actionable next steps.
