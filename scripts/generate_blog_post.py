@@ -136,25 +136,70 @@ def save_history(history: list[dict[str, Any]]) -> None:
     )
 
 
-def call_gemini_json(api_key: str, prompt: str, model: str) -> dict[str, Any]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.7,
-            "responseMimeType": "application/json",
-        },
-    }
-    resp = requests.post(url, json=payload, timeout=90)
+def list_available_gemini_models(api_key: str) -> list[str]:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    resp = requests.get(url, timeout=30)
     resp.raise_for_status()
-    data = resp.json()
-    candidates = data.get("candidates") or []
-    if not candidates:
-        raise RuntimeError(f"Resposta vazia do Gemini: {data}")
-    parts = candidates[0].get("content", {}).get("parts", [])
-    raw_text = "".join(p.get("text", "") for p in parts).strip()
-    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
-    return json.loads(raw_text)
+    models = []
+    for item in resp.json().get("models", []):
+        methods = item.get("supportedGenerationMethods") or []
+        if "generateContent" in methods:
+            name = (item.get("name") or "").replace("models/", "")
+            if name and "embedding" not in name and "aqa" not in name:
+                models.append(name)
+    return models
+
+
+def pick_text_models(api_key: str) -> list[str]:
+    preferred = [
+        os.getenv("GEMINI_TEXT_MODEL", "").strip(),
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-3-flash-preview",
+        "gemini-2.0-flash",
+        "gemini-flash-latest",
+    ]
+    ordered: list[str] = [m for m in preferred if m]
+    try:
+        available = list_available_gemini_models(api_key)
+        flash_models = [m for m in available if "flash" in m and "image" not in m and "tts" not in m and "audio" not in m]
+        other_models = [m for m in available if "pro" in m and "image" not in m]
+        for m in flash_models + other_models + available:
+            if m not in ordered and "image" not in m and "tts" not in m:
+                ordered.append(m)
+    except Exception as exc:
+        print(f"[warn] Não foi possível listar modelos Gemini: {exc}")
+    return ordered
+
+
+def call_gemini_json(api_key: str, prompt: str, models_to_try: list[str]) -> dict[str, Any]:
+    last_err: Exception | None = None
+    for model in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.7,
+                "responseMimeType": "application/json",
+            },
+        }
+        resp = requests.post(url, json=payload, timeout=90)
+        if resp.status_code == 404:
+            print(f"[warn] Modelo {model} retornou 404, tentando próximo...")
+            continue
+        if not resp.ok:
+            print(f"[warn] Erro HTTP {resp.status_code} no modelo {model}: {resp.text[:400]}")
+            last_err = requests.HTTPError(f"{resp.status_code} for {model}", response=resp)
+            continue
+        data = resp.json()
+        candidates = data.get("candidates") or []
+        if not candidates:
+            raise RuntimeError(f"Resposta vazia do Gemini ({model}): {data}")
+        parts = candidates[0].get("content", {}).get("parts", [])
+        raw_text = "".join(p.get("text", "") for p in parts).strip()
+        raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
+        return json.loads(raw_text)
+    raise RuntimeError(f"Nenhum modelo Gemini funcionou. Último erro: {last_err}")
 
 
 def article_word_count(article: dict[str, Any]) -> int:
@@ -750,7 +795,7 @@ def main() -> int:
         print("ERRO: variável de ambiente GEMINI_API_KEY não definida.", file=sys.stderr)
         return 1
 
-    text_model = os.getenv("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
+    models_to_try = pick_text_models(api_key)
     now_brt = datetime.now(BRT)
     today_iso = now_brt.strftime("%Y-%m-%d")
 
@@ -765,8 +810,8 @@ def main() -> int:
         if not any(word in titles_lower for word in slugify(t).split("-")[:3] if len(word) > 4)
     ] or RECURRING_TOPICS
 
-    print(f"[info] Artigos existentes: {len(existing_posts)} | Gerando novo artigo com {text_model}...")
-    article = call_gemini_json(api_key, build_generation_prompt(existing_titles, candidate_topics), text_model)
+    print(f"[info] Artigos existentes: {len(existing_posts)} | Modelos candidatos: {models_to_try[:5]}...")
+    article = call_gemini_json(api_key, build_generation_prompt(existing_titles, candidate_topics), models_to_try)
 
     wc = article_word_count(article)
     print(f"[info] Contagem inicial de palavras: {wc}")
@@ -774,7 +819,7 @@ def main() -> int:
         if MIN_WORDS <= wc <= MAX_WORDS:
             break
         print(f"[info] Ajustando tamanho do artigo (tentativa {attempt}, atual={wc})...")
-        article = call_gemini_json(api_key, build_length_adjustment_prompt(article, wc), text_model)
+        article = call_gemini_json(api_key, build_length_adjustment_prompt(article, wc), models_to_try)
         wc = article_word_count(article)
         print(f"[info] Nova contagem de palavras: {wc}")
 
