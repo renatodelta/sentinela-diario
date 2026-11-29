@@ -94,6 +94,115 @@ def text_to_html(body_text: str) -> str:
     return f'<div style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;">{escaped.replace(chr(10), "<br>")}</div>'
 
 
+def _post_resend(api_key: str, payload: dict[str, Any]) -> requests.Response:
+    return requests.post(
+        RESEND_API_URL,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+        json=payload,
+        timeout=20,
+    )
+
+
+def build_missing_email_summary(items: list[dict[str, Any]], sent_count: int) -> tuple[str, str, str]:
+    """Monta assunto, texto e HTML do resumo de ocorrências pendentes sem e-mail."""
+    hoje = datetime.now().strftime("%d/%m/%Y")
+    total = len(items)
+    subject = f"[Sentinela Diário] Resumo {hoje}: {total} ocorrência(s) sem e-mail automático"
+
+    order_map = {"alta": 0, "media": 1, "baixa": 2}
+    ordered = sorted(
+        items,
+        key=lambda x: (
+            order_map.get((x.get("prioridade") or "").lower(), 9),
+            str(x.get("data_publicacao") or ""),
+            str(x.get("edicao") or ""),
+        ),
+    )
+
+    lines_txt = [
+        f"Olá, Renato!",
+        "",
+        f"O Sentinela Diário rodou em {hoje} e identificou {total} nova(s) ocorrência(s) pendente(s) sem e-mail encontrado automaticamente (e-mails enviados a empresas nesta execução: {sent_count}).",
+        "",
+        "Ocorrências sem e-mail automático:",
+        "",
+    ]
+
+    rows_html = []
+    badge_colors = {
+        "alta": ("#FEE2E2", "#991B1B"),
+        "media": ("#FEF3C7", "#92400E"),
+        "baixa": ("#E0F2FE", "#075985"),
+    }
+
+    for it in ordered:
+        prio = (it.get("prioridade") or "media").upper()
+        bg, fg = badge_colors.get(prio.lower(), ("#F1F5F9", "#334155"))
+        emp = it.get("razao_social_oficial") or it.get("empresa") or it.get("id") or "Empresa não identificada"
+        cnpj = it.get("cnpj") or "não informado no PDF"
+        edicao = it.get("edicao") or "-"
+        data_pub = it.get("data_publicacao") or "-"
+        pagina = it.get("pagina") or "-"
+        ato = it.get("tipo_ato") or "-"
+        valor = it.get("valor") or ""
+        telefone = it.get("telefone") or ""
+
+        detalhes_txt = f"Edição {edicao} ({data_pub}, pág. {pagina}) | {ato} | CNPJ: {cnpj}"
+        if valor:
+            detalhes_txt += f" | Valor: {valor}"
+        if telefone:
+            detalhes_txt += f" | Tel: {telefone}"
+        lines_txt.append(f"- [{prio}] {emp}")
+        lines_txt.append(f"  {detalhes_txt}")
+
+        extra_parts = []
+        if valor:
+            extra_parts.append(f"Valor: <strong>{html.escape(str(valor))}</strong>")
+        if telefone:
+            extra_parts.append(f"Tel: <strong>{html.escape(str(telefone))}</strong>")
+        extra_html = f"<br><span style='color:#475569;font-size:12px;'>{' &bull; '.join(extra_parts)}</span>" if extra_parts else ""
+
+        rows_html.append(
+            f"<tr>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #E2E8F0;vertical-align:top;'>"
+            f"<span style='display:inline-block;padding:2px 8px;border-radius:4px;background:{bg};color:{fg};font-size:11px;font-weight:bold;'>{html.escape(prio)}</span>"
+            f"</td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #E2E8F0;vertical-align:top;'>"
+            f"<div style='font-weight:bold;color:#0F172A;'>{html.escape(str(emp))}</div>"
+            f"<div style='color:#475569;font-size:12px;margin-top:2px;'>Edição {html.escape(str(edicao))} ({html.escape(str(data_pub))}, pág. {html.escape(str(pagina))}) &bull; {html.escape(str(ato))} &bull; CNPJ: {html.escape(str(cnpj))}</div>"
+            f"{extra_html}"
+            f"</td>"
+            f"</tr>"
+        )
+
+    lines_txt.extend([
+        "",
+        "Você pode revisar e adicionar e-mails manualmente no painel: https://sentineladiario.com/painel.html",
+    ])
+
+    html_body = (
+        f"<div style='font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#0F172A;max-width:720px;'>"
+        f"<p>Olá, Renato!</p>"
+        f"<p>O <strong>Sentinela Diário</strong> rodou em <strong>{html.escape(hoje)}</strong> e identificou <strong>{total}</strong> nova(s) ocorrência(s) pendente(s) sem e-mail encontrado automaticamente "
+        f"(e-mails enviados a empresas nesta execução: <strong>{sent_count}</strong>).</p>"
+        f"<table cellpadding='0' cellspacing='0' border='0' style='width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;'>"
+        f"<thead><tr style='background:#F8FAFC;text-align:left;'>"
+        f"<th style='padding:8px;border-bottom:2px solid #CBD5E1;width:80px;'>Prioridade</th>"
+        f"<th style='padding:8px;border-bottom:2px solid #CBD5E1;'>Empresa / Publicação</th>"
+        f"</tr></thead>"
+        f"<tbody>{''.join(rows_html)}</tbody>"
+        f"</table>"
+        f"<p style='margin-top:16px;'>Revise e adicione e-mails manualmente no painel: "
+        f"<a href='https://sentineladiario.com/painel.html' style='color:#2563EB;'>sentineladiario.com/painel.html</a></p>"
+        f"</div>"
+    )
+
+    return subject, "\n".join(lines_txt), html_body
+
+
 def export_csv(all_items: list[dict[str, Any]]) -> None:
     with OCORRENCIAS_CSV.open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.writer(f, delimiter=";")
@@ -141,6 +250,7 @@ def send_pending_emails(dry_run: bool = False, respect_settings: bool = True) ->
     ocorrencias = store.get("ocorrencias", [])
 
     sent_count = 0
+    missing_email_items: list[dict[str, Any]] = []
     for it in ocorrencias:
         if it.get("prioridade") == "descartar":
             continue
@@ -153,6 +263,8 @@ def send_pending_emails(dry_run: bool = False, respect_settings: bool = True) ->
             if e and "@" in e
         ]
         if not recipients:
+            if not it.get("resumo_notificado_em"):
+                missing_email_items.append(it)
             continue
 
         subject = (it.get("assunto_email") or "").strip()
@@ -178,15 +290,7 @@ def send_pending_emails(dry_run: bool = False, respect_settings: bool = True) ->
             continue
 
         try:
-            resp = requests.post(
-                RESEND_API_URL,
-                headers={
-                    "Authorization": f"Bearer {api_key}",
-                    "Content-Type": "application/json",
-                },
-                json=payload,
-                timeout=20,
-            )
+            resp = _post_resend(api_key, payload)
             if resp.status_code in (200, 201):
                 res_data = resp.json()
                 it["status"] = "enviado"
@@ -203,11 +307,41 @@ def send_pending_emails(dry_run: bool = False, respect_settings: bool = True) ->
         # Respeita limite de requisicoes por segundo do Resend
         time.sleep(0.6)
 
-    if not dry_run and sent_count > 0:
+    summary_sent = False
+    if missing_email_items:
+        sum_subject, sum_text, sum_html = build_missing_email_summary(missing_email_items, sent_count)
+        if dry_run:
+            print(f"[send_auto_emails][DRY-RUN] Enviaria resumo para {COPY_TO_EMAIL} com {len(missing_email_items)} ocorrencia(s) sem e-mail.")
+        else:
+            try:
+                resp = _post_resend(
+                    api_key,
+                    {
+                        "from": sender,
+                        "to": [COPY_TO_EMAIL],
+                        "reply_to": COPY_TO_EMAIL,
+                        "subject": sum_subject,
+                        "text": sum_text + SIGNATURE_TEXT,
+                        "html": sum_html + SIGNATURE_HTML,
+                    },
+                )
+                if resp.status_code in (200, 201):
+                    now_iso = datetime.now().isoformat(timespec="seconds")
+                    for it in missing_email_items:
+                        it["resumo_notificado_em"] = now_iso
+                    summary_sent = True
+                    res_id = resp.json().get("id", "")
+                    print(f"[send_auto_emails] Resumo enviado para {COPY_TO_EMAIL} ({len(missing_email_items)} itens) | id={res_id}")
+                else:
+                    print(f"[send_auto_emails] Erro Resend ({resp.status_code}) ao enviar resumo: {resp.text}")
+            except Exception as exc:
+                print(f"[send_auto_emails] Excecao ao enviar resumo: {exc}")
+
+    if not dry_run and (sent_count > 0 or summary_sent):
         store["atualizado_em"] = datetime.now().isoformat(timespec="seconds")
         OCORRENCIAS_JSON.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
         export_csv(ocorrencias)
-        print(f"[send_auto_emails] Total enviados: {sent_count}. JSON e CSV atualizados.")
+        print(f"[send_auto_emails] Total enviados: {sent_count} | Resumo: {'sim' if summary_sent else 'nao'}. JSON e CSV atualizados.")
     else:
         print(f"[send_auto_emails] Concluido. Total enviados: {sent_count}.")
 

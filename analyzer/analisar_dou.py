@@ -609,7 +609,7 @@ def analyze_all(enrich_api: bool = False, force: bool = False) -> list[dict[str,
             # Preserva edições do usuário se já existia
             if item_id in existing_map:
                 old = existing_map[item_id]
-                for keep_key in ["status", "notas", "assunto_email", "texto_email", "emails_selecionados", "enviado_em", "enviado_para", "resend_id"]:
+                for keep_key in ["status", "notas", "assunto_email", "texto_email", "emails_selecionados", "enviado_em", "enviado_para", "resend_id", "resumo_notificado_em"]:
                     if old.get(keep_key) is not None and old.get(keep_key) != "":
                         item[keep_key] = old[keep_key]
                 # Mescla e-mails adicionados manualmente
