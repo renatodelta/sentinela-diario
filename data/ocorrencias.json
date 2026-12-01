@@ -1,12 +1,13 @@
 {
-  "gerado_em": "2026-11-28T03:05:59",
-  "total": 62,
+  "gerado_em": "2026-12-01T01:43:11",
+  "total": 66,
   "arquivos_analisados": [
     "diario_sjc_3833_2882.pdf",
     "diario_sjc_3834_2883.pdf",
     "diario_sjc_3835_2884.pdf",
     "diario_sjc_3836_2886.pdf",
     "diario_sjc_3837_2887.pdf",
+    "diario_sjc_3838_2888.pdf",
     "dm_2026-11-18_completo.pdf",
     "dm_2026-11-19_completo.pdf"
   ],
@@ -42,7 +43,8 @@
       "texto_email": "Olá, equipe da BANCO SANTANDER (BRASIL) S/A,\n\nVi que a BANCO SANTANDER (BRASIL) S/A teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.833, de 23/11/2026, página 3):\n\n• Ato: CONTRATO Nº 539/2026 (valor citado: R$ 28.086.000,00)\n• Objeto: CONTRATACAO DE INSTITUICAO BANCARIA PARA OPERAR OS SERVICOS DE PROCESSAMENTO E GERENCIAMENTO DE CREDITOS PROVENIENTES DA FOLHA DE PAGAMENTO DOS SERVIDORES ATIVOS, INATIVOS, EMPREGA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da BANCO SANTANDER (BRASIL) S/A?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3833_2882.pdf",
@@ -75,7 +77,8 @@
       "texto_email": "Olá, equipe da INTERMAPAS GEOTECNOLOGIAS LTDA,\n\nVi que a INTERMAPAS GEOTECNOLOGIAS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.833, de 23/11/2026, página 3):\n\n• Ato: 1° TERMO DE ADITAMENTO DO CONTRATO Nº 419/2025 (valor citado: MAIS R$ 440.910,00)\n• Objeto: ALTERAÇÃO QUALITATIVA E QUANTITATIVA AO CONTRATO DE N° 419/2025, CUJO OBJETO É A CONTRATACAO DE SERVICOS TECNICOS ESPECIALIZADOS PARA IMPLANTACAO DE CADASTRO TECNICO MULTIFINALITAR.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da INTERMAPAS GEOTECNOLOGIAS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3834_2883.pdf",
@@ -108,7 +111,8 @@
       "texto_email": "Olá, equipe da MARTINS CONSTRUÇÕES LTDA,\n\nVi que a MARTINS CONSTRUÇÕES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 3):\n\n• Ato: CONTRATO Nº 540/2026 (valor citado: R$ 774.990,00)\n• Objeto: CONTRATACAO DE EMPRESA ESPECIALIZADA EM CONSTRUCAO CIVIL PARA REFORMA E AMPLIACAO DA UBS ALTOS DE SANTANA PRAZO: 270 (DUZENTOS E SETENTA) DIAS.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da MARTINS CONSTRUÇÕES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3834_2883.pdf",
@@ -141,7 +145,8 @@
       "texto_email": "Olá, equipe da LOCALIZA VEICULOS ESPECIAS S.A,\n\nVi que a LOCALIZA VEICULOS ESPECIAS S.A teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 3):\n\n• Ato: RESCISÃO DO CONTRATO Nº 388/2023\n• Objeto: TERMO DE RESCISÃO DO CONTRATO 388/2023.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da LOCALIZA VEICULOS ESPECIAS S.A?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -174,7 +179,8 @@
       "texto_email": "Olá, equipe da BATUTA EVENTOS LTDA,\n\nVi que a BATUTA EVENTOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 3):\n\n• Ato: CONTRATO Nº 545/2026 (valor citado: R$ 757.950,00)\n• Objeto: PRESTACAO DE SERVICOS DE ORGANIZACAO E EXECUCAO DE EVENTOS, PARA A REALIZACAO DO EVENTO NATAL ILUMINADO. PRAZO: 03/12/2026 ATÉ 07/01/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da BATUTA EVENTOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -207,7 +213,8 @@
       "texto_email": "Olá, equipe da W. M. R. TRANSPORTES LTDA,\n\nVi que a W. M. R. TRANSPORTES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 4):\n\n• Ato: 3° TERMO DE ADITAMENTO DO CONTRATO Nº 432/2021 (valor citado: MAIS R$ 206.240,00)\n• Objeto: PRORROGAÇÃO EXCEPCIONAL E PRAZO, REAJUSTE E INCLUSÃO DE CLÁUSULA RESOLUTIVA REFERENTE À PRESTACAO DE SERVICOS COM CAMINHAO BASCULANTE, TIPO TOCO E CAMINHAO 3/4 COM CARROCERIA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da W. M. R. TRANSPORTES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -240,7 +247,8 @@
       "texto_email": "Olá, equipe da AVAREMED DISTRIBUIDORA DE MEDICAMENTOS LTDA,\n\nVi que a AVAREMED DISTRIBUIDORA DE MEDICAMENTOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 4):\n\n• Ato: 1° TERMO DE ADITAMENTO DO ARP Nº 185/2025 (valor citado: MAIS R$ 215.525,00)\n• Objeto: PRORROGAÇÃO DO PRAZO CONTRATUAL DA ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MEDICAMENTOS DIVERSOS - GRUPO XXII.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da AVAREMED DISTRIBUIDORA DE MEDICAMENTOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -275,7 +283,8 @@
       "texto_email": "Olá, equipe da INDUSTRIA E COMERCIO MANA PAES E DOCES LTDA,\n\nIdentificamos hoje uma publicação urgente envolvendo o CNPJ da empresa no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 8):\n\n• Ato: Edital de Interdição (Vigilância Sanitária)\n• Processo: 130416/2026\n• Resumo: Interdição parcial ou total do estabelecimento (suspensão de atividades pela Vigilância Sanitária).\n\nEstou lançando o Sentinela Diário, um sistema que monitora o CNPJ das empresas nos Diários Oficiais e envia um resumo imediato no WhatsApp e por e-mail sempre que sai qualquer notificação, edital sanitário, contrato ou prazo — evitando que a empresa seja pega de surpresa.\n\nGostaria de testar gratuitamente por 15 dias para a INDUSTRIA E COMERCIO MANA PAES E DOCES LTDA?\nVocê pode conhecer mais e ativar o teste em: https://sentineladiario.com/\n\nFico à disposição!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -308,7 +317,8 @@
       "texto_email": "Olá, equipe da BLUBRINK COMERCIO E DISTRIBUICAO LTDA,\n\nVi que a BLUBRINK COMERCIO E DISTRIBUICAO LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 541/2026 (valor citado: R$ 286.229,00)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da BLUBRINK COMERCIO E DISTRIBUICAO LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -341,7 +351,8 @@
       "texto_email": "Olá, equipe da HARMONIA ZASSCJ LTDA,\n\nVi que a HARMONIA ZASSCJ LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 542/2026 (valor citado: R$ 25.312,00)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da HARMONIA ZASSCJ LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -374,7 +385,8 @@
       "texto_email": "Olá, equipe da NOG. COM VARIEDADES LTDA,\n\nVi que a NOG. COM VARIEDADES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 543/2026 (valor citado: R$ 5.916,68)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da NOG. COM VARIEDADES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -407,7 +419,8 @@
       "texto_email": "Olá, equipe da R M DORNELLES COMERCIO E TECNOLOGIA,\n\nVi que a R M DORNELLES COMERCIO E TECNOLOGIA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 544/2026 (valor citado: R$ 225.796,60)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da R M DORNELLES COMERCIO E TECNOLOGIA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -440,7 +453,8 @@
       "texto_email": "Olá, equipe da SANTIAGO COMERCIAL LTDA,\n\nVi que a SANTIAGO COMERCIAL LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 546/2026 (valor citado: R$ 229.842,00)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da SANTIAGO COMERCIAL LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -473,7 +487,8 @@
       "texto_email": "Olá, equipe da TONSIG COMERCIO DE MATERIAIS EDUCATIVOS LTDA,\n\nVi que a TONSIG COMERCIO DE MATERIAIS EDUCATIVOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 547/2026 (valor citado: R$ 1.732.800,00)\n• Objeto: AQUISICAO DE COLECOES EDUCACIONAIS INTEGRADAS E MOVEIS - BAU TEATRINHO TURMA DA MONICA PRAZO: 90 (NOVENTA) DIAS.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da TONSIG COMERCIO DE MATERIAIS EDUCATIVOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -506,7 +521,8 @@
       "texto_email": "Olá, equipe da J & L TRANSPORTE LTDA,\n\nVi que a J & L TRANSPORTE LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 549/2026 (valor citado: R$ 511.200,00)\n• Objeto: PRESTACAO DE SERVICOS COM CAMINHAO BASCULANTE, TIPO TOCO, COM CAPACIDADE DE CARGA SUPERIOR A 5M3, COM MOTORISTA. PRAZO: 24 (VINTE E QUATRO) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da J & L TRANSPORTE LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -539,7 +555,8 @@
       "texto_email": "Olá, equipe da HC DO VALE TRANSPORTES LTDA,\n\nVi que a HC DO VALE TRANSPORTES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 550/2026 (valor citado: R$ 1.024.608,00)\n• Objeto: PRESTACAO DE SERVICOS COM CAMINHAO BASCULANTE, TIPO TOCO, COM CAPACIDADE DE CARGA SUPERIOR A 5M3, COM MOTORISTA. PRAZO: 24 (VINTE E QUATRO) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da HC DO VALE TRANSPORTES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -572,7 +589,8 @@
       "texto_email": "Olá, equipe da ATENA SERVICOS E LOCACOES LTDA,\n\nVi que a ATENA SERVICOS E LOCACOES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 551/2026 (valor citado: R$ 1.075.838,40)\n• Objeto: PRESTACAO DE SERVICOS COM CAMINHAO BASCULANTE, TIPO TOCO, COM CAPACIDADE DE CARGA SUPERIOR A 5M3, COM MOTORISTA. PRAZO: 24 (VINTE E QUATRO) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ATENA SERVICOS E LOCACOES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -605,7 +623,8 @@
       "texto_email": "Olá, equipe da DISCWORD COMERCIAL LTDA,\n\nVi que a DISCWORD COMERCIAL LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 4):\n\n• Ato: CONTRATO Nº 552/2026 (valor citado: R$ 227.695,00)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da DISCWORD COMERCIAL LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -638,7 +657,8 @@
       "texto_email": "Olá, equipe da LAVOR’ART COMERCIO DE MOVEIS LTDA,\n\nVi que a LAVOR’ART COMERCIO DE MOVEIS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 5):\n\n• Ato: CONTRATO Nº 553/2026 (valor citado: R$ 167.240,00)\n• Objeto: AQUISICAO DE BRINQUEDOS, JOGOS E MATERIAIS PEDAGOGICOS. PRAZO: 05/03/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da LAVOR’ART COMERCIO DE MOVEIS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -671,7 +691,8 @@
       "texto_email": "Olá, equipe da ESCOLA CRIATIVA COMERCIO E SERVICOS DE EQUIPAMENTOS CIENTIFICOS LTDA,\n\nVi que a ESCOLA CRIATIVA COMERCIO E SERVICOS DE EQUIPAMENTOS CIENTIFICOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 5):\n\n• Ato: 4°TERMO DE ADITAMENTO DO CONTRATO Nº 48/2023 (valor citado: MAIS R$ 221.799,96)\n• Objeto: PRORROGAÇÃO DA CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICO DE MANUTENCAO PREVENTIVA E CORRETIVA INTEGRAL DOS EQUIPAMENTOS DO ACERVO CIENTIFICO DO MUSEU INTERATIVO DE CIENCIAS.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ESCOLA CRIATIVA COMERCIO E SERVICOS DE EQUIPAMENTOS CIENTIFICOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3837_2887.pdf",
@@ -704,7 +725,42 @@
       "texto_email": "Olá, equipe da VITAFOURMED LTDA,\n\nVi que a VITAFOURMED LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.837, de 27/11/2026, página 16):\n\n• Ato: CONTRATO Nº 554/2026 (valor citado: R$ 779.000,00)\n• Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO D PRAZO: 12 (DOZE) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da VITAFOURMED LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
+    },
+    {
+      "arquivo_pdf": "diario_sjc_3838_2888.pdf",
+      "edicao": "3.838",
+      "data_publicacao": "30/11/2026",
+      "pagina": 5,
+      "tipo_ato": "2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023",
+      "contrato_ou_arp": "2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023",
+      "empresa": "CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA",
+      "cnpj": "",
+      "objeto": "2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023 PROCESSO Nº 78280/2023 TERMO DE APOSTILAMENTO AO CONTRATO Nº. 475/2023 CELEBRADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS, POR INTERMÉDIO DA SECRETARIA DE EDUCAÇÃO E CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA. 1 - DO",
+      "valor": "R$ 614.800,64",
+      "vigencia": "",
+      "modalidade": "Apostilamento",
+      "processo": "78280/2023",
+      "trecho": "2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023 PROCESSO Nº 78280/2023 TERMO DE APOSTILAMENTO AO CONTRATO Nº. 475/2023 CELEBRADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS, POR INTERMÉDIO DA SECRETARIA DE EDUCAÇÃO E CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA. 1 - DO OBJETO DO APOSTILAMENTO REAJUSTE DE PREÇOS DO CONTRATO Nº 475/2023 MEDIANTE A APLICAÇÃO DO ÍNDICE IPC FIPE, CONFORME DISPOSTO NA CLÁUSULA 5ª, NO PERCENTUAL DE 3,906560%, REFERENTE AO ACUMULADO DO PERÍODO DE JANEIRO/2025 A DEZEMBRO/2025, COM INÍCIO DOS EFEITOS FINANCEIROS A PARTIR DE 01/04/2026. SEGUE EM ANEXO A ESTE T",
+      "prioridade": "alta",
+      "motivo_descarte": "",
+      "gancho": "Contrato/aditivo de alto valor (R$ 614.800,64) publicado na pág. 5.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "2ef2beffda5e",
+      "assunto_email": "Publicação no Diário Oficial de SJC (2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023) — CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA",
+      "texto_email": "Olá, equipe da CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA,\n\nVi que a CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.838, de 30/11/2026, página 5):\n\n• Ato: 2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023 (valor citado: R$ 614.800,64)\n• Objeto: 2º TERMO DE APOSTILAMENTO AO CONTRATO Nº 475/2023 PROCESSO Nº 78280/2023 TERMO DE APOSTILAMENTO AO CONTRATO Nº. 475/2023 CELEBRADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS, POR INT.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da CIDADANIA E DAVID R C BARBOSA TRANSPORTES E LOCACAO LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -845,7 +901,8 @@
       "texto_email": "Olá, equipe da ANA & ROSA COMERCIO DE CARNES LTDA,\n\nIdentificamos hoje uma publicação urgente envolvendo o CNPJ da empresa no Diário Oficial do Município de São José dos Campos (Edição nº 3.831, de 18/11/2026, página 11):\n\n• Ato: Edital de Interdição (Vigilância Sanitária)\n• Processo: conforme edital\n• Resumo: Interdição parcial ou total do estabelecimento (suspensão de atividades pela Vigilância Sanitária).\n\nEstou lançando o Sentinela Diário, um sistema que monitora o CNPJ das empresas nos Diários Oficiais e envia um resumo imediato no WhatsApp e por e-mail sempre que sai qualquer notificação, edital sanitário, contrato ou prazo — evitando que a empresa seja pega de surpresa.\n\nGostaria de testar gratuitamente por 15 dias para a ANA & ROSA COMERCIO DE CARNES LTDA?\nVocê pode conhecer mais e ativar o teste em: https://sentineladiario.com/\n\nFico à disposição!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -878,7 +935,8 @@
       "texto_email": "Olá, equipe da 65.032.191 JOAB SANTANA DA SILVA,\n\nIdentificamos hoje uma publicação urgente envolvendo o CNPJ da empresa no Diário Oficial do Município de São José dos Campos (Edição nº 3.831, de 18/11/2026, página 11):\n\n• Ato: Edital de Interdição (Vigilância Sanitária)\n• Processo: conforme edital\n• Resumo: Interdição parcial ou total do estabelecimento (suspensão de atividades pela Vigilância Sanitária).\n\nEstou lançando o Sentinela Diário, um sistema que monitora o CNPJ das empresas nos Diários Oficiais e envia um resumo imediato no WhatsApp e por e-mail sempre que sai qualquer notificação, edital sanitário, contrato ou prazo — evitando que a empresa seja pega de surpresa.\n\nGostaria de testar gratuitamente por 15 dias para a 65.032.191 JOAB SANTANA DA SILVA?\nVocê pode conhecer mais e ativar o teste em: https://sentineladiario.com/\n\nFico à disposição!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-19_completo.pdf",
@@ -1145,7 +1203,8 @@
       "texto_email": "Olá, equipe da NUTRIPORT COMERCIAL LTDA,\n\nVi que a NUTRIPORT COMERCIAL LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.833, de 23/11/2026, página 3):\n\n• Ato: ARP Nº 85/2026 (valor citado: R$ 76.860,00)\n• Objeto: FORNECIMENTO DE DIETAS E FÓRMULAS INFANTIS - AÇÃO JUDICIAL - GRUPO I. PRAZO: 12 (DOZE) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da NUTRIPORT COMERCIAL LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3833_2882.pdf",
@@ -1178,7 +1237,8 @@
       "texto_email": "Olá, equipe da G5 DO VALE TRANSPORTES LTDA,\n\nVi que a G5 DO VALE TRANSPORTES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.833, de 23/11/2026, página 3):\n\n• Ato: 2° TERMO DE ADITAMENTO DO CONTRATO Nº 580/2023 (valor citado: MAIS R$ 37.800,00)\n• Objeto: PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO N° 580/2023, CUJO OBJETO CONSISTE NA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE FRETE, CAPACIDADE MÍNIMA DE 15 .\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da G5 DO VALE TRANSPORTES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3833_2882.pdf",
@@ -1211,7 +1271,8 @@
       "texto_email": "Olá, equipe da TOCCATO TECNOLOGIA EM SISTEMAS LTDA,\n\nVi que a TOCCATO TECNOLOGIA EM SISTEMAS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.833, de 23/11/2026, página 3):\n\n• Ato: 3° TERMO DE ADITAMENTO DO CONTRATO Nº 576/2023 (valor citado: MAIS R$ 61.366,68)\n• Objeto: PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO N° 576/2023, PARA RENOVACAO DA MANUTENCAO DE LICENCA DA SOLUCAO QLIK, COM SUPORTE TECNICO.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da TOCCATO TECNOLOGIA EM SISTEMAS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3834_2883.pdf",
@@ -1244,7 +1305,8 @@
       "texto_email": "Olá, equipe da NTI BRASIL SOLUCOES DIGITAIS LTDA,\n\nVi que a NTI BRASIL SOLUCOES DIGITAIS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 3):\n\n• Ato: 1° TERMO DE ADITAMENTO DO CONTRATO Nº 551/2025 (valor citado: MAIS R$ 82.814,80)\n• Objeto: PRORROGAÇÃO DA VIGÊNCIA DO CONTRATO, APLICAÇÃO DO REAJUISTE CONTRATUAL E O REGISTRO DA ALTERAÇÃO DA RAZÃO SOCIAL DA CONTRATADA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da NTI BRASIL SOLUCOES DIGITAIS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3834_2883.pdf",
@@ -1277,7 +1339,8 @@
       "texto_email": "Olá, equipe da ECOO DIVULGACOES COMERCIAIS LTDA,\n\nVi que a ECOO DIVULGACOES COMERCIAIS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 3):\n\n• Ato: 3° TERMO DE ADITAMENTO DO CONTRATO Nº 549/2023 (valor citado: MAIS R$ 183.900,00)\n• Objeto: PRORROGAÇÃO CONTRATUAL DE PRESTAÇÃO DE SERVIÇO DE DISTRIBUIÇÃO DE JORNAIS E MATERIAL IMPRESSO.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ECOO DIVULGACOES COMERCIAIS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3834_2883.pdf",
@@ -1310,7 +1373,8 @@
       "texto_email": "Olá, equipe da COMERCIAL DE ALIMENTOS RENATO RINALDI LTDA,\n\nVi que a COMERCIAL DE ALIMENTOS RENATO RINALDI LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 3):\n\n• Ato: 1° TERMO DE ADITAMENTO DO ARP Nº 182/2025 (valor citado: MAIS R$ 100.886,50)\n• Objeto: PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DA ATA DE REGISTRO DE PRECOS N° 182/2025, PARA FORNECIMENTO DE MARGARINA VEGETAL.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da COMERCIAL DE ALIMENTOS RENATO RINALDI LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -1343,7 +1407,8 @@
       "texto_email": "Olá, equipe da AUTO SUTURE DO BRASIL LTDA - VALOR: R$ 96.250,00 C.B.S. MEDICO CIENTIFICA LTDA. - VALOR: R$ 1.305,00 COLOPLAST DO BRASIL LTDA. - VALOR: R$ 127.150,50 DAKFILM COMERCIAL LTDA. - VALOR: R$ 12.104,00,\n\nVi que a AUTO SUTURE DO BRASIL LTDA - VALOR: R$ 96.250,00 C.B.S. MEDICO CIENTIFICA LTDA. - VALOR: R$ 1.305,00 COLOPLAST DO BRASIL LTDA. - VALOR: R$ 127.150,50 DAKFILM COMERCIAL LTDA. - VALOR: R$ 12.104,00 teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 3):\n\n• Ato: ARP Nº 86/2026\n• Objeto: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAIS MÉDICOS - AÇÃO JUDICIAL. PRAZO: 12 (DOZE) MESE.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da AUTO SUTURE DO BRASIL LTDA - VALOR: R$ 96.250,00 C.B.S. MEDICO CIENTIFICA LTDA. - VALOR: R$ 1.305,00 COLOPLAST DO BRASIL LTDA. - VALOR: R$ 127.150,50 DAKFILM COMERCIAL LTDA. - VALOR: R$ 12.104,00?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -1376,7 +1441,8 @@
       "texto_email": "Olá, equipe da GRUPO SS MULTISERVICE LTDA,\n\nVi que a GRUPO SS MULTISERVICE LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.835, de 25/11/2026, página 4):\n\n• Ato: 2°TERMO DE ADITAMENTO DO CONTRATO Nº 588/2024 (valor citado: MAIS R$ 196.753,15)\n• Objeto: PRORROGAÇÃO DO PRAZO CONTRATUAL E REAJUSTE DE VALOR DA CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS DE LIMPEZA E CONSERVACAO NOS CONSELHOS TUTELARES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da GRUPO SS MULTISERVICE LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3835_2884.pdf",
@@ -1466,7 +1532,8 @@
       "texto_email": "Olá, equipe da FIRVAL - FISIOTERAPIA E REABILITACAO DO V.DO PARAIBA LTDA - EPP,\n\nVi que a FIRVAL - FISIOTERAPIA E REABILITACAO DO V.DO PARAIBA LTDA - EPP teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 5):\n\n• Ato: 2°TERMO DE ADITAMENTO DO CONTRATO Nº 587/2023 (valor citado: MAIS R$ 14.400,00)\n• Objeto: PRORROGAÇÃO DE PRAZO CONTRATUAL DA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SERVIÇOS EM FONOAUDIOLOGIA - AÇÃO JUDICIAL.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da FIRVAL - FISIOTERAPIA E REABILITACAO DO V.DO PARAIBA LTDA - EPP?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -1499,7 +1566,8 @@
       "texto_email": "Olá, equipe da ILG COMERCIAL LTDA,\n\nVi que a ILG COMERCIAL LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 5):\n\n• Ato: 1° TERMO DE ADITAMENTO DO ARP Nº 183/2025 (valor citado: MAIS R$ 65.340,00)\n• Objeto: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MEDICAMENTOS DIVERSOS - GRUPO XXIII.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ILG COMERCIAL LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -1532,7 +1600,8 @@
       "texto_email": "Olá, equipe da AGLON COMÉRCIO E REPRESENTAÇÕES LTDA,\n\nVi que a AGLON COMÉRCIO E REPRESENTAÇÕES LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 5):\n\n• Ato: 1°TERMO DE ADITAMENTO DO ARP Nº 187/2025 (valor citado: MAIS R$ 661,50)\n• Objeto: PRORROGAÇÃO DA ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MEDICAMENTOS DIVERSOS - AÇÃO JUDICIAL - GRUPO VIII.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da AGLON COMÉRCIO E REPRESENTAÇÕES LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -1565,7 +1634,8 @@
       "texto_email": "Olá, equipe da ENERGY TELECOM SUL SEGURANÇA DA INFORMAÇÃO LTDA,\n\nVi que a ENERGY TELECOM SUL SEGURANÇA DA INFORMAÇÃO LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 32):\n\n• Ato: 3º TERMO DE ADITAMENTO DO CONTRATO Nº 27/2023\n• Objeto: CONTRATAÇÃO DE UMA EMPRESA ESPECIALIZADA PARA FORNECER SERVIÇOS TÉCNICOS RELACIONADOS À SOLUÇÃO DE BACKUP E RESTORE EM DISCO, EM FITAS LTO E EM NUVEM, CONTEMPLANDO A LICENÇA DO SOF.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ENERGY TELECOM SUL SEGURANÇA DA INFORMAÇÃO LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3837_2887.pdf",
@@ -1598,7 +1668,123 @@
       "texto_email": "Olá, equipe da FACILITE LOCACOES E S,\n\nVi que a FACILITE LOCACOES E S teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.837, de 27/11/2026, página 16):\n\n• Ato: 3° TERMO DE ADITAMENTO DO CONTRATO Nº 89/2022 (valor citado: MAIS R$ 123.754,50)\n• Objeto: ACRÉSCIMO QUANTITATIVO DE VIAGENS CORRESPONDENTES À COM PRANCHA PARA TRANSPORTE DE MAQUINA PESADA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da FACILITE LOCACOES E S?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
+    },
+    {
+      "arquivo_pdf": "diario_sjc_3838_2888.pdf",
+      "edicao": "3.838",
+      "data_publicacao": "30/11/2026",
+      "pagina": 5,
+      "tipo_ato": "ARP Nº 87/2026",
+      "contrato_ou_arp": "ARP Nº 87/2026",
+      "empresa": "ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00",
+      "cnpj": "",
+      "objeto": "ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL ODONTOLÓGICO - BROCAS. PRAZO: 12 (DOZE) MESES",
+      "valor": "",
+      "vigencia": "",
+      "modalidade": "PREGAO ELETRONICO N° 214/2026",
+      "processo": "105267/2026",
+      "trecho": "ARP Nº 87/2026 DATA: 27/11/2026 PARTES: MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00. OBJETO: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL ODONTOLÓGICO - BROCAS. PRAZO: 12 (DOZE) MESES MODALIDADE: PREGAO ELETRONICO N° 214/2026 PROCESSO ADMINISTRATIVO DIGITAL: 105267/2026",
+      "prioridade": "media",
+      "motivo_descarte": "",
+      "gancho": "Publicação oficial envolvendo a empresa na pág. 5.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "87b63bd94ba5",
+      "assunto_email": "Publicação no Diário Oficial de SJC (ARP Nº 87/2026) — ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00",
+      "texto_email": "Olá, equipe da ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00,\n\nVi que a ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00 teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.838, de 30/11/2026, página 5):\n\n• Ato: ARP Nº 87/2026\n• Objeto: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL ODONTOLÓGICO - BROCAS. PRAZO: 12 (DOZE) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da ATHENA COMÉRCIO DE PRODUTOS ODONTOLOGICOS MEDICOS E HOSPITALARES LTDA. - VALOR: R$ 15.884,50 MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS EIRELI - VALOR: R$ 5.660,00?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
+    },
+    {
+      "arquivo_pdf": "diario_sjc_3838_2888.pdf",
+      "edicao": "3.838",
+      "data_publicacao": "30/11/2026",
+      "pagina": 5,
+      "tipo_ato": "ARP Nº 88/2026",
+      "contrato_ou_arp": "ARP Nº 88/2026",
+      "empresa": "DISTRIBUIDORA BRAZLIMP LTDA - VALOR: R$ 189.300,00",
+      "cnpj": "26.844.478/0001-91",
+      "objeto": "ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE GARRAFAS TÉRMICAS PRAZO: 12 (DOZE) MESES",
+      "valor": "",
+      "vigencia": "",
+      "modalidade": "PREGAO ELETRONICO N° 203/2026",
+      "processo": "100802/2026",
+      "trecho": "ARP Nº 88/2026 DATA: 30/11/2026 PARTES: MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E DISTRIBUIDORA BRAZLIMP LTDA - VALOR: R$ 189.300,00 OBJETO: ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE GARRAFAS TÉRMICAS PRAZO: 12 (DOZE) MESES MODALIDADE: PREGAO ELETRONICO N° 203/2026 PROCESSO ADMINISTRATIVO DIGITAL: 100802/2026",
+      "prioridade": "media",
+      "motivo_descarte": "",
+      "gancho": "Publicação oficial envolvendo a empresa na pág. 5.",
+      "razao_social_oficial": "DISTRIBUIDORA BRAZLIMP LTDA",
+      "situacao_cadastral": "ATIVA",
+      "municipio": "VOLTA REDONDA",
+      "uf": "RJ",
+      "telefone": "2433264438",
+      "cnae": "Comércio varejista de artigos de papelaria",
+      "socios": [
+        "HELDER BRAZ MAIA"
+      ],
+      "emails": [
+        {
+          "email": "vendas@brazlimp.com",
+          "fonte": "Licitações Públicas / Volta Redonda"
+        }
+      ],
+      "id": "f7d8271a3e83",
+      "assunto_email": "Publicação no Diário Oficial de SJC (ARP Nº 88/2026) — DISTRIBUIDORA BRAZLIMP LTDA",
+      "texto_email": "Olá, equipe da DISTRIBUIDORA BRAZLIMP LTDA,\n\nVi que a DISTRIBUIDORA BRAZLIMP LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.838, de 30/11/2026, página 5):\n\n• Ato: ARP Nº 88/2026\n• Objeto: ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE GARRAFAS TÉRMICAS PRAZO: 12 (DOZE) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da DISTRIBUIDORA BRAZLIMP LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "enviado",
+      "notas": "",
+      "emails_selecionados": [
+        "vendas@brazlimp.com"
+      ],
+      "enviado_em": "2026-12-01T01:43:12",
+      "enviado_para": [
+        "vendas@brazlimp.com"
+      ],
+      "resend_id": "01a22f45-2ba0-7be5-8f00-158dbe2f625e"
+    },
+    {
+      "arquivo_pdf": "diario_sjc_3838_2888.pdf",
+      "edicao": "3.838",
+      "data_publicacao": "30/11/2026",
+      "pagina": 5,
+      "tipo_ato": "5° TERMO DE ADITAMENTO DO CONTRATO Nº 20/2024",
+      "contrato_ou_arp": "5° TERMO DE ADITAMENTO DO CONTRATO Nº 20/2024",
+      "empresa": "URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA",
+      "cnpj": "",
+      "objeto": "PRORROGAÇÃO DE PRAZO DE VIGÊNCIA DO CONTRATO N° 20/2024, PARA LOCACAO DE SOLUCAO DE SISTEMA PROJETIVO DIGITAL PARA PLANETARIO. NOVA VIGÊNIA: 19/07/2027",
+      "valor": "MAIS R$ 50.400,00",
+      "vigencia": "",
+      "modalidade": "PREGAO ELETRONICO N°205/2023",
+      "processo": "134770/2023",
+      "trecho": "5° TERMO DE ADITAMENTO DO CONTRATO Nº 20/2024 DATA: 27/11/2026 PARTES: MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA OBJETO: PRORROGAÇÃO DE PRAZO DE VIGÊNCIA DO CONTRATO N° 20/2024, PARA LOCACAO DE SOLUCAO DE SISTEMA PROJETIVO DIGITAL PARA PLANETARIO. NOVA VIGÊNIA: 19/07/2027 VALOR: MAIS R$ 50.400,00 MODALIDADE: PREGAO ELETRONICO N°205/2023 PROCESSO ADMINISTRATIVO DIGITAL: 134770/2023",
+      "prioridade": "media",
+      "motivo_descarte": "",
+      "gancho": "Prorrogação de vigência / saldo contratual publicado na pág. 5.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "cdc916cf6ad3",
+      "assunto_email": "Publicação no Diário Oficial de SJC (5° TERMO DE ADITAMENTO DO CONTRATO Nº 20/2024) — URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA",
+      "texto_email": "Olá, equipe da URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA,\n\nVi que a URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.838, de 30/11/2026, página 5):\n\n• Ato: 5° TERMO DE ADITAMENTO DO CONTRATO Nº 20/2024 (valor citado: MAIS R$ 50.400,00)\n• Objeto: PRORROGAÇÃO DE PRAZO DE VIGÊNCIA DO CONTRATO N° 20/2024, PARA LOCACAO DE SOLUCAO DE SISTEMA PROJETIVO DIGITAL PARA PLANETARIO. NOVA VIGÊNIA: 19/07/2027.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da URANIA PLANETARIO MOVEL ORGANIZACAO DE EVENTOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -2028,7 +2214,8 @@
       "texto_email": "Olá, equipe da RM GEOTECNOLOGIAS LTDA,\n\nVi que a RM GEOTECNOLOGIAS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.834, de 24/11/2026, página 4):\n\n• Ato: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 508/2025\n• Objeto: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 508/2025, CELEBRADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E A RM GEOTECNOLOGIAS LTDA, PARA ALTERAÇÃO DA RAZÃO SOCIAL. PELO PRESENTE INST.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da RM GEOTECNOLOGIAS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3836_2886.pdf",
@@ -2061,7 +2248,8 @@
       "texto_email": "Olá, equipe da EMPRESA CLA TRANSPORTES DE PASSAGEIROS LTDA.,\n\nVi que a EMPRESA CLA TRANSPORTES DE PASSAGEIROS LTDA. teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.836, de 26/11/2026, página 3):\n\n• Ato: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 506/2025\n• Objeto: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 506/2025 PROCESSO ADMINISTRATIVO Nº 92819/2025 PREGÃO ELETRÔNICO Nº 100/SGAF/2025 APOSTILAMENTO QUE SE FAZ AO CONTRATO Nº 506/2025, CELEBRA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da EMPRESA CLA TRANSPORTES DE PASSAGEIROS LTDA.?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3837_2887.pdf",
@@ -2094,7 +2282,8 @@
       "texto_email": "Olá, equipe da 2.2,\n\nVi que a 2.2 teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.837, de 27/11/2026, página 16):\n\n• Ato: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 506/2025 (valor citado: R$ 44.780,30)\n• Objeto: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 506/2025 PROCESSO ADMINISTRATIVO Nº 92819/2025 PREGÃO ELETRÔNICO Nº 100/SGAF/2025 APOSTILAMENTO QUE SE FAZ AO CONTRATO Nº 506/2025, CELEBRA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da 2.2?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -2129,7 +2318,8 @@
       "texto_email": "Olá, equipe da DHR MORAES ENGENHARIA LTDA,\n\nVi que a DHR MORAES ENGENHARIA LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.831, de 18/11/2026, página 3):\n\n• Ato: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 443/2026\n• Objeto: 1º TERMO DE APOSTILAMENTO AO CONTRATO Nº 443/2026 CELEBRADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS, POR INTERMÉDIO DA SECRETARIA DE GESTÃO DE OBRAS E A EMPRESA DHR MORAES ENGENHA.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da DHR MORAES ENGENHARIA LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -2162,7 +2352,8 @@
       "texto_email": "Olá, equipe da VINICIUS DE ABREU MAZZOLIN,\n\nVi que a VINICIUS DE ABREU MAZZOLIN teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.831, de 18/11/2026, página 11):\n\n• Ato: Registro Sanitário (SIM)\n• Objeto: Deferimento de Título de Registro no Serviço de Inspeção Municipal (SIM).\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da VINICIUS DE ABREU MAZZOLIN?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
       "status": "pendente",
       "notas": "",
-      "emails_selecionados": []
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-01T01:43:12"
     },
     {
       "arquivo_pdf": "diario_sjc_3833_2882.pdf",
@@ -2329,5 +2520,6 @@
       "notas": "",
       "emails_selecionados": []
     }
-  ]
+  ],
+  "atualizado_em": "2026-12-01T01:43:12"
 }
