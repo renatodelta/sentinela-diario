@@ -268,6 +268,7 @@ REGRAS OBRIGATÓRIAS DE TAMANHO E ESTRUTURA:
   "excerpt": "Resumo de 1 a 2 frases para o card da página inicial do blog.",
   "reading_time_min": 5,
   "image_prompt": "Detailed editorial photography prompt in English for a 16:9 realistic business/legal office scene representing this topic, clean modern lighting, no text, no watermarks, no letters.",
+  "image_search_queries": ["2-3 word English photo search query specific to this article", "alternative 2-3 word business/legal photo query", "third 2-3 word office/document photo query"],
   "image_alt": "Descrição da imagem em português para atributo alt",
   "image_caption": "Legenda curta da imagem ligada ao benefício prático do artigo.",
   "intro_paragraphs": [
@@ -355,20 +356,60 @@ def discover_image_models(api_key: str) -> tuple[list[str], list[str]]:
     return imagen_models, gemini_img_models
 
 
-def fetch_openverse_photo(out_path: Path, slug: str) -> bool:
-    queries = [
+def _build_photo_queries(slug: str, search_queries: list[str] | None) -> list[str]:
+    defaults = [
         "business office laptop",
         "legal contract signing",
         "corporate meeting desk",
         "financial spreadsheet laptop",
-        "government building architecture",
         "lawyer office documents",
+        "government building architecture",
     ]
-    # Escolhe uma query deterministica baseada no slug para variar as fotos entre artigos
-    idx = sum(ord(c) for c in slug) % len(queries)
-    ordered_queries = queries[idx:] + queries[:idx]
+    idx = sum(ord(c) for c in slug) % len(defaults)
+    rotated_defaults = defaults[idx:] + defaults[:idx]
+    cleaned = [q.strip() for q in (search_queries or []) if isinstance(q, str) and q.strip()]
+    seen: set[str] = set()
+    ordered: list[str] = []
+    for q in cleaned + rotated_defaults:
+        ql = q.lower()
+        if ql not in seen:
+            seen.add(ql)
+            ordered.append(q)
+    return ordered[:6]
 
-    for q in ordered_queries[:3]:
+
+def fetch_pexels_photo(out_path: Path, queries: list[str]) -> bool:
+    pexels_key = os.getenv("PEXELS_API_KEY", "").strip()
+    if not pexels_key:
+        return False
+    for q in queries[:3]:
+        try:
+            resp = requests.get(
+                "https://api.pexels.com/v1/search",
+                params={"query": q, "orientation": "landscape", "size": "large", "per_page": 5},
+                headers={"Authorization": pexels_key},
+                timeout=25,
+            )
+            if not resp.ok:
+                print(f"[warn] Pexels HTTP {resp.status_code} para '{q}'")
+                continue
+            for photo in resp.json().get("photos") or []:
+                img_url = (photo.get("src") or {}).get("large2x") or (photo.get("src") or {}).get("large")
+                if not img_url:
+                    continue
+                img_resp = requests.get(img_url, timeout=25)
+                if img_resp.ok and len(img_resp.content) > 15_000:
+                    save_resized_jpg(img_resp.content, out_path)
+                    print(f"[ok] Foto contextual obtida via Pexels (query='{q}').")
+                    return True
+        except Exception as exc:
+            print(f"[warn] Pexels query '{q}' falhou: {exc}")
+    return False
+
+
+def fetch_openverse_photo(out_path: Path, slug: str, search_queries: list[str] | None = None) -> bool:
+    queries = _build_photo_queries(slug, search_queries)
+    for q in queries:
         try:
             resp = requests.get(
                 "https://api.openverse.org/v1/images/",
@@ -378,10 +419,11 @@ def fetch_openverse_photo(out_path: Path, slug: str) -> bool:
                     "license_type": "commercial",
                     "page_size": 10,
                 },
-                headers={"User-Agent": "SentinelaDiarioBlogBot/1.0"},
+                headers={"User-Agent": "SentinelaDiarioBlogBot/1.0 (https://sentineladiario.com)"},
                 timeout=25,
             )
             if not resp.ok:
+                print(f"[warn] Openverse HTTP {resp.status_code} para '{q}'")
                 continue
             results = resp.json().get("results") or []
             for item in results:
@@ -392,7 +434,7 @@ def fetch_openverse_photo(out_path: Path, slug: str) -> bool:
                     img_resp = requests.get(img_url, headers={"User-Agent": "SentinelaDiarioBlogBot/1.0"}, timeout=25)
                     if img_resp.ok and len(img_resp.content) > 15_000:
                         save_resized_jpg(img_resp.content, out_path)
-                        print(f"[ok] Foto editorial obtida via Openverse (query='{q}').")
+                        print(f"[ok] Foto contextual obtida via Openverse (query='{q}').")
                         return True
                 except Exception:
                     continue
@@ -401,7 +443,65 @@ def fetch_openverse_photo(out_path: Path, slug: str) -> bool:
     return False
 
 
-def generate_cover_image(api_key: str, image_prompt: str, out_path: Path, title_fallback: str, category_fallback: str) -> None:
+def fetch_wikimedia_photo(out_path: Path, queries: list[str]) -> bool:
+    blocked_terms = ("handcuff", "arrest", "mugshot", "efta", "diagram", "chart", "logo", "icon", "scan")
+    headers = {"User-Agent": "SentinelaDiarioBlogBot/1.0 (https://sentineladiario.com)"}
+    for q in queries:
+        try:
+            resp = requests.get(
+                "https://commons.wikimedia.org/w/api.php",
+                params={
+                    "action": "query",
+                    "generator": "search",
+                    "gsrnamespace": 6,
+                    "gsrsearch": q,
+                    "gsrlimit": 12,
+                    "prop": "imageinfo",
+                    "iiprop": "url|size|mime",
+                    "iiurlwidth": 1280,
+                    "format": "json",
+                },
+                headers=headers,
+                timeout=25,
+            )
+            if not resp.ok:
+                print(f"[warn] Wikimedia HTTP {resp.status_code} para '{q}'")
+                continue
+            pages = list((resp.json().get("query") or {}).get("pages", {}).values())
+            for page in pages:
+                title_lower = (page.get("title") or "").lower()
+                if any(bad in title_lower for bad in blocked_terms):
+                    continue
+                info = (page.get("imageinfo") or [{}])[0]
+                mime = info.get("mime", "")
+                w = info.get("width") or 0
+                h = info.get("height") or 0
+                if mime not in ("image/jpeg", "image/png") or w < 800 or h <= 0 or w <= h:
+                    continue
+                img_url = info.get("thumburl") or info.get("url")
+                if not img_url:
+                    continue
+                try:
+                    img_resp = requests.get(img_url, headers=headers, timeout=25)
+                    if img_resp.ok and len(img_resp.content) > 15_000:
+                        save_resized_jpg(img_resp.content, out_path)
+                        print(f"[ok] Foto contextual obtida via Wikimedia Commons (query='{q}').")
+                        return True
+                except Exception:
+                    continue
+        except Exception as exc:
+            print(f"[warn] Wikimedia query '{q}' falhou: {exc}")
+    return False
+
+
+def generate_cover_image(
+    api_key: str,
+    image_prompt: str,
+    out_path: Path,
+    title_fallback: str,
+    category_fallback: str,
+    search_queries: list[str] | None = None,
+) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     imagen_models, gemini_img_models = discover_image_models(api_key)
 
@@ -421,32 +521,43 @@ def generate_cover_image(api_key: str, image_prompt: str, out_path: Path, title_
                     save_resized_jpg(img_bytes, out_path)
                     print(f"[ok] Imagem gerada via {imagen_model}.")
                     return
+            else:
+                print(f"[warn] {imagen_model} HTTP {resp.status_code}: {resp.text[:200]}")
         except Exception as exc:
             print(f"[warn] {imagen_model} falhou: {exc}")
 
     # 2) Tenta modelos Gemini Image via :generateContent
     for gm_model in gemini_img_models:
-        try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{gm_model}:generateContent?key={api_key}"
-            payload = {
-                "contents": [{"parts": [{"text": f"Create a 16:9 photorealistic editorial corporate photograph: {image_prompt}"}]}],
-                "generationConfig": {"responseModalities": ["IMAGE"]},
-            }
-            resp = requests.post(url, json=payload, timeout=90)
-            if resp.ok:
-                for cand in resp.json().get("candidates", []):
-                    for part in cand.get("content", {}).get("parts", []):
-                        inline = part.get("inlineData") or part.get("inline_data")
-                        if inline and inline.get("data"):
-                            img_bytes = base64.b64decode(inline["data"])
-                            save_resized_jpg(img_bytes, out_path)
-                            print(f"[ok] Imagem gerada via {gm_model}.")
-                            return
-        except Exception as exc:
-            print(f"[warn] {gm_model} falhou: {exc}")
+        for modalities in (["TEXT", "IMAGE"], ["IMAGE"]):
+            try:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{gm_model}:generateContent?key={api_key}"
+                payload = {
+                    "contents": [{"parts": [{"text": f"Create a 16:9 photorealistic editorial corporate photograph: {image_prompt}"}]}],
+                    "generationConfig": {"responseModalities": modalities},
+                }
+                resp = requests.post(url, json=payload, timeout=90)
+                if resp.ok:
+                    for cand in resp.json().get("candidates", []):
+                        for part in cand.get("content", {}).get("parts", []):
+                            inline = part.get("inlineData") or part.get("inline_data")
+                            if inline and inline.get("data"):
+                                img_bytes = base64.b64decode(inline["data"])
+                                save_resized_jpg(img_bytes, out_path)
+                                print(f"[ok] Imagem gerada via {gm_model}.")
+                                return
+                else:
+                    print(f"[warn] {gm_model} ({modalities}) HTTP {resp.status_code}: {resp.text[:200]}")
+            except Exception as exc:
+                print(f"[warn] {gm_model} falhou: {exc}")
 
-    # 3) Fallback para fotografia real gratuita via Openverse (CC comercial)
-    if fetch_openverse_photo(out_path, out_path.stem):
+    queries = _build_photo_queries(out_path.stem, search_queries)
+
+    # 3) Tenta Pexels (se PEXELS_API_KEY estiver configurada), Openverse e Wikimedia Commons
+    if fetch_pexels_photo(out_path, queries):
+        return
+    if fetch_openverse_photo(out_path, out_path.stem, search_queries):
+        return
+    if fetch_wikimedia_photo(out_path, queries):
         return
 
     # 4) Último recurso: fallback local com Pillow
@@ -919,6 +1030,7 @@ def main() -> int:
         out_path=img_path,
         title_fallback=article["h1"],
         category_fallback=article.get("category", "Licitações"),
+        search_queries=article.get("image_search_queries") or [],
     )
 
     html_out = render_article_html(article, slug, now_brt, existing_posts)
