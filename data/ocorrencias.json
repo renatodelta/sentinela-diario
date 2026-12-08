@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-08T06:59:16",
-  "total": 93,
+  "gerado_em": "2026-12-08T23:26:20",
+  "total": 94,
   "arquivos_analisados": [
     "diario_sjc_3833_2882.pdf",
     "diario_sjc_3834_2883.pdf",
@@ -13,6 +13,7 @@
     "diario_sjc_3841_2892.pdf",
     "diario_sjc_3842_2893.pdf",
     "diario_sjc_3843_2894.pdf",
+    "diario_sjc_3844_2896.pdf",
     "dm_2026-11-18_completo.pdf",
     "dm_2026-11-19_completo.pdf"
   ],
@@ -1174,6 +1175,40 @@
       "notas": "",
       "emails_selecionados": [],
       "resumo_notificado_em": "2026-12-08T01:45:50"
+    },
+    {
+      "arquivo_pdf": "diario_sjc_3844_2896.pdf",
+      "edicao": "3.844",
+      "data_publicacao": "08/12/2026",
+      "pagina": 3,
+      "tipo_ato": "CONTRATO Nº 560/2026",
+      "contrato_ou_arp": "CONTRATO Nº 560/2026",
+      "empresa": "MILCLEAN COMERCIO E SERVICOS LTDA",
+      "cnpj": "",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇO DE MANEJO, CONTENÇÃO E AUXILIO AO TRATAMENTO DE ANIMAIS, COM HIGIENIZAÇÃO E MANUTENÇÃO DE CANIS E GATIS. PRAZO: 06 (SEIS) MESES",
+      "valor": "R$ 347.243,52",
+      "vigencia": "",
+      "modalidade": "DISPENSA DE LICITACAO",
+      "processo": "119083/2026",
+      "trecho": "CONTRATO Nº 560/2026 DATA: 07/12/2026 PARTES: MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E MILCLEAN COMERCIO E SERVICOS LTDA OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇO DE MANEJO, CONTENÇÃO E AUXILIO AO TRATAMENTO DE ANIMAIS, COM HIGIENIZAÇÃO E MANUTENÇÃO DE CANIS E GATIS. PRAZO: 06 (SEIS) MESES VALOR: R$ 347.243,52 MODALIDADE: DISPENSA DE LICITACAO PROCESSO ADMINISTRATIVO DIGITAL: 119083/2026",
+      "prioridade": "alta",
+      "motivo_descarte": "",
+      "gancho": "Contrato/aditivo de alto valor (R$ 347.243,52) publicado na pág. 3.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "780be54caf30",
+      "assunto_email": "Publicação no Diário Oficial de SJC (CONTRATO Nº 560/2026) — MILCLEAN COMERCIO E SERVICOS LTDA",
+      "texto_email": "Olá, equipe da MILCLEAN COMERCIO E SERVICOS LTDA,\n\nVi que a MILCLEAN COMERCIO E SERVICOS LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.844, de 08/12/2026, página 3):\n\n• Ato: CONTRATO Nº 560/2026 (valor citado: R$ 347.243,52)\n• Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇO DE MANEJO, CONTENÇÃO E AUXILIO AO TRATAMENTO DE ANIMAIS, COM HIGIENIZAÇÃO E MANUTENÇÃO DE CANIS E GATIS. PRAZO: 06 (SEIS) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da MILCLEAN COMERCIO E SERVICOS LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-08T23:26:21"
     },
     {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
@@ -3437,5 +3472,6 @@
       "notas": "",
       "emails_selecionados": []
     }
-  ]
+  ],
+  "atualizado_em": "2026-12-08T23:26:21"
 }
