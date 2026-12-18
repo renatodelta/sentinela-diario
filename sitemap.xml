@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://sentineladiario.com/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -123,6 +123,12 @@
   <url>
     <loc>https://sentineladiario.com/blog/atestado-capacidade-tecnica-lei-14133-inabilitacao.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sentineladiario.com/blog/sancoes-inexecucao-lei-14133-dosimetria-prazos.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
