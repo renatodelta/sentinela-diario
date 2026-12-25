@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://sentineladiario.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -141,6 +141,12 @@
   <url>
     <loc>https://sentineladiario.com/blog/recebimento-provisorio-definitivo-lei-14133-atesto-pagamento.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sentineladiario.com/blog/acrescimos-supressoes-limites-lei-14133-contratos-publicos.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
