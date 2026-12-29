@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-29T03:29:05",
-  "total": 150,
+  "gerado_em": "2026-12-29T19:49:55",
+  "total": 151,
   "arquivos_analisados": [
     "diario_sjc_3833_2882.pdf",
     "diario_sjc_3834_2883.pdf",
@@ -28,6 +28,7 @@
     "diario_sjc_3855_2914.pdf",
     "diario_sjc_3856_2915.pdf",
     "diario_sjc_3856_2916.pdf",
+    "diario_sjc_3857_2917.pdf",
     "dm_2026-11-18_completo.pdf",
     "dm_2026-11-19_completo.pdf"
   ],
@@ -4289,6 +4290,40 @@
       "resumo_notificado_em": "2026-12-29T03:29:05"
     },
     {
+      "arquivo_pdf": "diario_sjc_3857_2917.pdf",
+      "edicao": "3.857",
+      "data_publicacao": "29/12/2026",
+      "pagina": 8,
+      "tipo_ato": "ARP Nº 101/2026",
+      "contrato_ou_arp": "ARP Nº 101/2026",
+      "empresa": "NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00",
+      "cnpj": "",
+      "objeto": "ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE RAÇÃO PARA CÃES FILHOTES E ADULTOS. PRAZO: 12 (DOZE) MESES",
+      "valor": "",
+      "vigencia": "",
+      "modalidade": "PREGAO ELETRONICO N° 234/2026",
+      "processo": "110790/2026",
+      "trecho": "ARP Nº 101/2026 DATA: 28/12/2026 PARTES: MUNICÍPIO DE SÃO JOSÉ DOS CAMPOS E NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00 OBJETO: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE RAÇÃO PARA CÃES FILHOTES E ADULTOS. PRAZO: 12 (DOZE) MESES MODALIDADE: PREGAO ELETRONICO N° 234/2026 PROCESSO ADMINISTRATIVO DIGITAL: 110790/2026",
+      "prioridade": "media",
+      "motivo_descarte": "",
+      "gancho": "Publicação oficial envolvendo a empresa na pág. 8.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "f2177ef1c5fa",
+      "assunto_email": "Publicação no Diário Oficial de SJC (ARP Nº 101/2026) — NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00",
+      "texto_email": "Olá, equipe da NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00,\n\nVi que a NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00 teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.857, de 29/12/2026, página 8):\n\n• Ato: ARP Nº 101/2026\n• Objeto: ATA DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE RAÇÃO PARA CÃES FILHOTES E ADULTOS. PRAZO: 12 (DOZE) MESES.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da NUTRISANO COMERCIO E DISTRIBUICAO LTDA. - VALOR: R$ 28.980,00. RODRIGO GAGLIARDI HARA LTDA - VALOR: R$ 129.000,00?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-29T19:49:55"
+    },
+    {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
       "edicao": "3.831",
       "data_publicacao": "18/11/2026",
@@ -5387,5 +5422,5 @@
       "emails_selecionados": []
     }
   ],
-  "atualizado_em": "2026-12-29T03:29:05"
+  "atualizado_em": "2026-12-29T19:49:55"
 }
