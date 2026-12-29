@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-28T22:17:12",
-  "total": 149,
+  "gerado_em": "2026-12-29T03:29:05",
+  "total": 150,
   "arquivos_analisados": [
     "diario_sjc_3833_2882.pdf",
     "diario_sjc_3834_2883.pdf",
@@ -27,6 +27,7 @@
     "diario_sjc_3854_2913.pdf",
     "diario_sjc_3855_2914.pdf",
     "diario_sjc_3856_2915.pdf",
+    "diario_sjc_3856_2916.pdf",
     "dm_2026-11-18_completo.pdf",
     "dm_2026-11-19_completo.pdf"
   ],
@@ -4254,6 +4255,40 @@
       "resumo_notificado_em": "2026-12-24T01:10:50"
     },
     {
+      "arquivo_pdf": "diario_sjc_3856_2916.pdf",
+      "edicao": "3.856",
+      "data_publicacao": "28/12/2026",
+      "pagina": 22,
+      "tipo_ato": "3º TERMO DE ADITAMENTO DO CONTRATO Nº 28/2023",
+      "contrato_ou_arp": "3º TERMO DE ADITAMENTO DO CONTRATO Nº 28/2023",
+      "empresa": "MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA",
+      "cnpj": "",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO PABX EM NUVEM, BASEADO EM PROTOCOLO SIP, INCLUINDO TRÁFEGO ILIMITADO PARA LIGAÇÕES LOCAIS E NACIONAIS, FIXO-FIXO E FIXO-MÓVEL, COM FORNECIMENTO DE EQUIPAMENTOS E MATERIAIS NECESSÁRIOS, VISANDO ATENDER AS NECESSIDADES DO INSTITUTO DE PREVIDÊNCIA DO SERVIDOR MUNICIPAL DE SÃO JOSÉ DOS CAMPOS. PRAZO: 12 (DOZE) MESES, A CONTAR DE 08 DE DEZEMBRO DE 2026 VALOR DO ADITIVO: R$ 63.594,29 (SESSENTA E TRÊS MIL, QUINHENTOS E NOVENTA E QUATRO REAIS E VINTE E NOVE CENTAVOS)",
+      "valor": "",
+      "vigencia": "",
+      "modalidade": "DISPENSA DE LICITAÇÃO Outros",
+      "processo": "",
+      "trecho": "3º TERMO DE ADITAMENTO DO CONTRATO Nº 28/2023 DATA: 01/12/2026 PARTES: INSTITUTO DE PREVIDÊNCIA DO SERVIDOR MUNICIPAL - IPSM E MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO PABX EM NUVEM, BASEADO EM PROTOCOLO SIP, INCLUINDO TRÁFEGO ILIMITADO PARA LIGAÇÕES LOCAIS E NACIONAIS, FIXO-FIXO E FIXO-MÓVEL, COM FORNECIMENTO DE EQUIPAMENTOS E MATERIAIS NECESSÁRIOS, VISANDO ATENDER AS NECESSIDADES DO INSTITUTO DE PREVIDÊNCIA DO SERVIDOR MUNICIPAL DE SÃO JOSÉ DOS CAMPOS. PRAZO: 12 (DOZE) MESES, A CONTAR DE 08 DE DEZEMBRO DE 2026 VALOR DO ",
+      "prioridade": "media",
+      "motivo_descarte": "",
+      "gancho": "Prorrogação de vigência / saldo contratual publicado na pág. 22.",
+      "razao_social_oficial": "",
+      "situacao_cadastral": "",
+      "municipio": "",
+      "uf": "",
+      "telefone": "",
+      "cnae": "",
+      "socios": [],
+      "emails": [],
+      "id": "4687cb49be52",
+      "assunto_email": "Publicação no Diário Oficial de SJC (3º TERMO DE ADITAMENTO DO CONTRATO Nº 28/2023) — MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA",
+      "texto_email": "Olá, equipe da MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA,\n\nVi que a MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA teve uma publicação recente no Diário Oficial do Município de São José dos Campos (Edição nº 3.856, de 28/12/2026, página 22):\n\n• Ato: 3º TERMO DE ADITAMENTO DO CONTRATO Nº 28/2023\n• Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO PABX EM NUVEM, BASEADO EM PROTOCOLO SIP, INCLUINDO TRÁFEGO ILIMITADO PARA LIGAÇÕES LOCAIS E NACIONAIS, FIXO-FIXO E.\n\nEstou lançando o Sentinela Diário, um sistema que monitora automaticamente o CNPJ da empresa nos Diários Oficiais e avisa no WhatsApp e e-mail com um resumo objetivo sempre que sai algo novo (contratos, aditivos, reajustes, prazos de vigência ou notificações).\n\nGostaria de testar gratuitamente por 15 dias para acompanhar os contratos e publicações da MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA?\nVeja como funciona em: https://sentineladiario.com/\n\nUm abraço!",
+      "status": "pendente",
+      "notas": "",
+      "emails_selecionados": [],
+      "resumo_notificado_em": "2026-12-29T03:29:05"
+    },
+    {
       "arquivo_pdf": "dm_2026-11-18_completo.pdf",
       "edicao": "3.831",
       "data_publicacao": "18/11/2026",
@@ -5351,5 +5386,6 @@
       "notas": "",
       "emails_selecionados": []
     }
-  ]
+  ],
+  "atualizado_em": "2026-12-29T03:29:05"
 }
